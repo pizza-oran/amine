@@ -22,7 +22,7 @@
           priceLabel: '500 DA',
           priceValue: 500,
           ingredients: 'Sauce tomate, fromage, poulet.',
-          image: 'pizza-poulet.jpg'
+          image: 'images/pizza-poulet.jpg'
         },
         {
           id: 'pizza-vegetarienne',
@@ -30,7 +30,7 @@
           priceLabel: '550 DA',
           priceValue: 550,
           ingredients: 'Sauce tomate, poivron, oignon, maïs, tomate, tomates cerises, champignons, fromage.',
-          image: 'pizza-vegetarienne.jpg'
+          image: 'images/pizza-vegetarienne.jpg'
         },
         {
           id: 'pizza-thon',
@@ -38,7 +38,7 @@
           priceLabel: '700 DA',
           priceValue: 700,
           ingredients: 'Sauce tomate, thon, fromage.',
-          image: 'pizza-thon.jpg'
+          image: 'images/pizza-thon.jpg'
         },
         {
           id: 'pizza-chicken',
@@ -46,7 +46,7 @@
           priceLabel: '700 DA',
           priceValue: 700,
           ingredients: 'Sauce blanche, poulet, fromage.',
-          image: 'pizza-chicken.jpg'
+          image: 'images/pizza-chicken.jpg'
         },
         {
           id: 'pizza-kebab',
@@ -54,7 +54,7 @@
           priceLabel: '750 DA',
           priceValue: 750,
           ingredients: 'Sauce tomate, kebab, fromage.',
-          image: 'pizza-kebab.jpg'
+          image: 'images/pizza-kebab.jpg'
         },
         {
           id: 'pizza-viande',
@@ -62,7 +62,7 @@
           priceLabel: '750 DA',
           priceValue: 750,
           ingredients: 'Sauce tomate, viande hachée, champignons, fromage.',
-          image: 'pizza-viande.jpg'
+          image: 'images/pizza-viande.jpg'
         },
         {
           id: 'pizza-fumee',
@@ -70,7 +70,7 @@
           priceLabel: '800 DA',
           priceValue: 800,
           ingredients: 'Sauce blanche, dinde fumée, hot-dog, fromage.',
-          image: 'pizza-fumee.jpg'
+          image: 'images/pizza-fumee.jpg'
         },
         {
           id: 'pizza-mexicaine',
@@ -78,7 +78,7 @@
           priceLabel: '800 DA',
           priceValue: 800,
           ingredients: 'Sauce tomate, poulet, viande, poivron, piment, fromage.',
-          image: 'pizza-mexicaine.jpg'
+          image: 'images/pizza-mexicaine.jpg'
         },
         {
           id: 'pizza-4-fromages',
@@ -86,7 +86,7 @@
           priceLabel: '800 DA',
           priceValue: 800,
           ingredients: 'Sauce blanche, mozzarella, gruyère, camembert, gouda.',
-          image: 'pizza-4-fromages.jpg'
+          image: 'images/pizza-4-fromages.jpg'
         },
         {
           id: 'pizza-crevettes',
@@ -94,7 +94,7 @@
           priceLabel: 'Prix variable',
           priceValue: null,
           ingredients: 'Sauce blanche, crevettes, fromage.',
-          image: 'pizza-crevettes.jpg'
+          image: 'images/pizza-crevettes.jpg'
         }
       ]
     },
@@ -110,7 +110,7 @@
           priceLabel: '350 DA',
           priceValue: 350,
           ingredients: 'Steak haché, salade, tomate, gouda.',
-          image: 'burger-cheese.jpg'
+          image: 'images/burger-cheese.jpg'
         },
         {
           id: 'burger-crispy',
@@ -118,7 +118,7 @@
           priceLabel: '400 DA',
           priceValue: 400,
           ingredients: 'Poulet pané, sauce algérienne, salade, tomate, gouda.',
-          image: 'burger-crispy.jpg'
+          image: 'images/burger-crispy.jpg'
         },
         {
           id: 'burger-royal',
@@ -126,7 +126,7 @@
           priceLabel: '400 DA',
           priceValue: 400,
           ingredients: 'Steak haché, camembert, œuf, salade, tomate, gouda.',
-          image: 'burger-royal.jpg'
+          image: 'images/burger-royal.jpg'
         },
         {
           id: 'burger-mix',
@@ -134,7 +134,7 @@
           priceLabel: '550 DA',
           priceValue: 550,
           ingredients: 'Poulet pané, viande, dinde fumée, salade, tomate, gouda.',
-          image: 'burger-mix.jpg'
+          image: 'images/burger-mix.jpg'
         }
       ]
     },
@@ -150,7 +150,7 @@
           priceLabel: '400 DA',
           priceValue: 400,
           ingredients: 'Poulet mariné, sauce maison, poulet, frites, gruyère, salade, tomate.',
-          image: 'sandwich-marine.jpg'
+          image: 'images/sandwich-marine.jpg'
         },
         {
           id: 'sandwich-pane',
@@ -158,7 +158,7 @@
           priceLabel: '500 DA',
           priceValue: 500,
           ingredients: 'Poulet pané, sauce maison, fromage, gruyère, salade, tomate.',
-          image: 'sandwich-pane.jpg'
+          image: 'images/sandwich-pane.jpg'
         },
         {
           id: 'sandwich-classic',
@@ -166,7 +166,7 @@
           priceLabel: '500 DA',
           priceValue: 500,
           ingredients: 'Viande hachée, sauce maison, gruyère, salade, tomate.',
-          image: 'sandwich-classic.jpg'
+          image: 'images/sandwich-classic.jpg'
         },
         {
           id: 'sandwich-bbq',
@@ -174,7 +174,7 @@
           priceLabel: '500 DA',
           priceValue: 500,
           ingredients: 'Sauce maison, viande hachée, dinde fumée, fromage, salade, tomate, gruyère, sauce BBQ.',
-          image: 'sandwich-bbq.jpg'
+          image: 'images/sandwich-bbq.jpg'
         },
         {
           id: 'sandwich-mexican',
@@ -182,7 +182,7 @@
           priceLabel: '500 DA',
           priceValue: 500,
           ingredients: 'Poulet, sauce maison, poivron, piment, salade, tomate, fromage, gruyère.',
-          image: 'sandwich-mexican.jpg'
+          image: 'images/sandwich-mexican.jpg'
         },
         {
           id: 'sandwich-mix',
@@ -190,7 +190,7 @@
           priceLabel: '550 DA',
           priceValue: 550,
           ingredients: 'Poulet, viande, sauce maison, fromage, gruyère.',
-          image: 'sandwich-mix.jpg'
+          image: 'images/sandwich-mix.jpg'
         },
         {
           id: 'sandwich-poulet-3-fromages',
@@ -198,7 +198,7 @@
           priceLabel: '600 DA',
           priceValue: 600,
           ingredients: 'Poulet, camembert, gruyère, gouda, sauce maison.',
-          image: 'sandwich-poulet-3-fromages.jpg'
+          image: 'images/sandwich-poulet-3-fromages.jpg'
         },
         {
           id: 'sandwich-viande-3-fromages',
@@ -206,7 +206,7 @@
           priceLabel: '600 DA',
           priceValue: 600,
           ingredients: 'Viande, camembert, gruyère, gouda, sauce maison.',
-          image: 'sandwich-viande-3-fromages.jpg'
+          image: 'images/sandwich-viande-3-fromages.jpg'
         },
         {
           id: 'special-poulet',
@@ -214,7 +214,7 @@
           priceLabel: '200 DA',
           priceValue: 200,
           ingredients: 'Poulet haché, fromage, frites, œuf.',
-          image: 'special-poulet.jpg'
+          image: 'images/special-poulet.jpg'
         },
         {
           id: 'special-viande-hachee',
@@ -222,7 +222,7 @@
           priceLabel: '250 DA',
           priceValue: 250,
           ingredients: 'Viande hachée, fromage, frites, œuf.',
-          image: 'special-viande-hachee.jpg'
+          image: 'images/special-viande-hachee.jpg'
         }
       ]
     },
@@ -238,7 +238,7 @@
           priceLabel: '650 DA',
           priceValue: 650,
           ingredients: '',
-          image: 'tacos-poulet.jpg'
+          image: 'images/tacos-poulet.jpg'
         },
         {
           id: 'tacos-pane',
@@ -246,7 +246,7 @@
           priceLabel: '650 DA',
           priceValue: 650,
           ingredients: '',
-          image: 'tacos-pane.jpg'
+          image: 'images/tacos-pane.jpg'
         },
         {
           id: 'tacos-viande',
@@ -254,7 +254,7 @@
           priceLabel: '650 DA',
           priceValue: 650,
           ingredients: '',
-          image: 'tacos-viande.jpg'
+          image: 'images/tacos-viande.jpg'
         },
         {
           id: 'tacos-mix',
@@ -262,7 +262,7 @@
           priceLabel: '700 DA',
           priceValue: 700,
           ingredients: '',
-          image: 'tacos-mix.jpg'
+          image: 'images/tacos-mix.jpg'
         }
       ]
     },
@@ -278,7 +278,7 @@
           priceLabel: '600 DA',
           priceValue: 600,
           ingredients: '',
-          image: 'box-tasty.jpg'
+          image: 'images/box-tasty.jpg'
         },
         {
           id: 'box-poulet',
@@ -286,7 +286,7 @@
           priceLabel: '650 DA',
           priceValue: 650,
           ingredients: '',
-          image: 'box-poulet.jpg'
+          image: 'images/box-poulet.jpg'
         },
         {
           id: 'box-pane',
@@ -294,7 +294,7 @@
           priceLabel: '700 DA',
           priceValue: 700,
           ingredients: '',
-          image: 'box-pane.jpg'
+          image: 'images/box-pane.jpg'
         },
         {
           id: 'box-viande',
@@ -302,7 +302,7 @@
           priceLabel: '700 DA',
           priceValue: 700,
           ingredients: '',
-          image: 'box-viande.jpg'
+          image: 'images/box-viande.jpg'
         },
         {
           id: 'box-mix',
@@ -310,7 +310,7 @@
           priceLabel: '800 DA',
           priceValue: 800,
           ingredients: '',
-          image: 'box-mix.jpg'
+          image: 'images/box-mix.jpg'
         }
       ]
     },
@@ -326,7 +326,7 @@
           priceLabel: '50 DA',
           priceValue: 50,
           ingredients: '',
-          image: 'eau.jpg'
+          image: 'images/eau.jpg'
         },
         {
           id: 'boisson-en-canette',
@@ -334,7 +334,7 @@
           priceLabel: '100 DA',
           priceValue: 100,
           ingredients: '',
-          image: 'boisson-en-canette.jpg'
+          image: 'images/boisson-en-canette.jpg'
         },
         {
           id: 'barquette-de-frites',
@@ -342,7 +342,7 @@
           priceLabel: '150 DA',
           priceValue: 150,
           ingredients: '',
-          image: 'barquette-de-frites.jpg'
+          image: 'images/barquette-de-frites.jpg'
         },
         {
           id: 'boisson-1l',
@@ -350,7 +350,7 @@
           priceLabel: '150 DA',
           priceValue: 150,
           ingredients: '',
-          image: 'boisson-1l.jpg'
+          image: 'images/boisson-1l.jpg'
         }
       ]
     }
