@@ -14,7 +14,7 @@
           priceLabel: '350 DA',
           priceValue: 350,
           ingredients: 'Sauce tomate, fromage.',
-          image: 'pizza-margherita.jpg'
+          image: 'images/pizza-margherita.jpg'
         },
         {
           id: 'pizza-poulet',
